@@ -115,22 +115,3 @@ Enjoy TiddlyWiki!
 If you encounter issues by using this container, make sure to check out the [**Common Docker issues**](https://mariushosting.com/synology-common-docker-issues-and-fixes/) article.
 
 **Note**: If you want to run the TiddlyWiki container over HTTPS, check [**How to Run Docker Containers Over HTTPS**](https://mariushosting.com/synology-how-to-run-docker-containers-over-https/). In order to make TiddlyWiki work via HTTPS, it’s mandatory to activate [**WebSocket**](https://mariushosting.com/synology-some-docker-containers-need-websocket/).
-
-**Note**: Can I run Docker on my Synology NAS? [**See the supported models**](https://mariushosting.com/can-i-run-docker-on-my-synology-nas/).  
-**Note**: [**How to Back Up Docker Containers on your Synology NAS.**](https://mariushosting.com/synology-how-to-back-up-docker-containers/)  
-**Note**: Find out [**how to update the TiddlyWiki container**](https://mariushosting.com/synology-how-to-update-docker-image/) with the latest image.  
-**Note**: [**How to Free Disk Space on Your NAS if You Run Docker**](https://mariushosting.com/synology-how-to-free-disk-space-on-your-nas-if-you-run-docker/).  
-**Note**: [**How to Schedule Start & Stop For Docker Containers**](https://mariushosting.com/synology-schedule-start-stop-for-docker-containers/).  
-**Note**: **[How to Activate Email Notifications](https://mariushosting.com/synology-how-to-activate-email-notifications/)**.  
-**Note**: [**How to Add Access Control Profile on Your NAS**](https://mariushosting.com/synology-how-to-add-access-control-profile-on-your-nas/).  
-**Note**: [**How to Change Docker Containers Restart Policy**](https://mariushosting.com/synology-how-to-change-docker-containers-restart-policy/).  
-**Note**: [**How to Use Docker Containers With VPN**](https://mariushosting.com/synology-how-to-use-docker-containers-with-vpn/).  
-**Note**: [**Convert Docker Run Into Docker Compose**](https://mariushosting.com/synology-convert-docker-run-into-docker-compose/).  
-**Note**: **[How to Clean Docker](https://mariushosting.com/synology-how-to-clean-docker/)**.  
-**Note**: **[How to Clean Docker Automatically](https://mariushosting.com/synology-how-to-clean-docker-automatically/)**.  
-**Note**: [**Best Practices When Using Docker and DDNS**](https://mariushosting.com/synology-best-practices-when-using-docker-and-ddns/).  
-**Note**: [**Some Docker Containers Need WebSocket**](https://mariushosting.com/synology-some-docker-containers-need-websocket/).  
-**Note**: [**Find out the Best NAS Models For Docker**](https://mariushosting.com/synology-best-nas-for-docker/).  
-**Note**: [**Activate Gmail SMTP For Docker Containers**](https://mariushosting.com/synology-activate-gmail-smtp-for-docker-containers/).
-
-This post was updated on Thursday / January 9th, 2025 at 7:59 PM
