@@ -1,1 +1,5 @@
-Welcome to the wiki wiki!
+Welcome to 
+
+
+(http://earlaser.github.io)   
+(http://page.earlaser.net) ; ?? 
